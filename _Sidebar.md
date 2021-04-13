@@ -3,6 +3,7 @@
 2. [Commands]
    
    a) [[ls|ls]]
+   b) [[ls|Commands/download]]
 
 
     
