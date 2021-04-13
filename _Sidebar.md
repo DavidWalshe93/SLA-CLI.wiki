@@ -1,7 +1,7 @@
 # TOC
 
-1. [Getting Started](#Getting Started)
-2. [Commands]
+1. [[Getting Started|getting_started]]
+2. Commands
    * [[ls|ls]]
    * [[download|download]]
 
