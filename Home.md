@@ -8,4 +8,9 @@
 [![Downloads](https://pepy.tech/badge/sla-cli)](https://pepy.tech/project/sla-cli)
 
 
-Welcome to the SLA-CLI wiki!
+> A Skin Lesion Acquisition (SLA) CLI tool designed to help source data for skin lesion research.
+
+Welcome to the SLA-CLI documentation wiki.
+
+Please use the TOC on the right hand side to select articles of interest.
+
